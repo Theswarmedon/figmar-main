@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1f3a;
+    margin: 0;
+}
+
+header {
+    background-color: #0b3c78;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo_titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 40px;
+}
+
+.textos_header h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.textos_header p {
+    font-size: 14px;
+    color: #fdfdfd;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+}
+
+nav ul li a {
+    color: rgb(0, 0, 0);
+    padding: 10px 18px;
+    font-size: 16px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.tarjeta, .apartado_texto {
+    background-color: #eaf2fb;
+    border: 2px solid #0b3c78;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.tarjeta a {
+    color: #0b1f3a;
+}
+
+.tarjeta figure, .imagen_grande {
+    margin: 0;
+}
+
+.tarjeta img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.imagen_grande img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+table {
+    color: black;
+    border: 3px solid #0b3c78;
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+td, th {
+    border: 1px solid #0b3c78;
+    padding: 8px;
+}
+
+footer {
+    background-color: #0b1f3a;
+    color: white;
+    padding: 15px 40px;
+}
